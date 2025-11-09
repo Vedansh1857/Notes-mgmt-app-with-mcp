@@ -6,7 +6,7 @@ from starlette.requests import Request as StarletteRequest
 from starlette.responses import JSONResponse
 from fastmcp.server.auth import BearerAuthProvider
 from fastmcp.server.dependencies import get_access_token, AccessToken
-from database import NoteRepository
+from backend.database import NoteRepository
 from jose import jwt
 import os
 
